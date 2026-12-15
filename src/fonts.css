@@ -1,0 +1,26 @@
+/* ---------------------------------------------------------------------------
+   Typefaces (chosen from the fontpool catalogue)
+   • Cabinet Grotesk  — display. Stroke contrast gives headings character. (ITF / Fontshare)
+   • Bespoke Sans     — body text. Humanist, open counters, made for reading. (ITF / Fontshare)
+   • JetBrains Mono   — dates, tags, counters. Self-hosted from /public/fonts.
+
+   Cabinet Grotesk and Bespoke Sans load from Fontshare's free CSS service.
+   To self-host instead: download both from fontshare.com, put the .woff2 files in
+   public/fonts/, delete the @import line, and add @font-face rules like the one below.
+   --------------------------------------------------------------------------- */
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=bespoke-sans@400,500,700&display=swap');
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2');
+}
